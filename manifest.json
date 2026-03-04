@@ -1,0 +1,15 @@
+{
+  "name": "Aset Manajemen",
+  "short_name": "Inventaris IT",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1Thes3aNxbHmnWSqKil4YrmOukPwK1ejj",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
